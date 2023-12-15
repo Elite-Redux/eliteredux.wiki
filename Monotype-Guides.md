@@ -3,6 +3,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Zigzagoon | Route 101 |
 | Lillipup | Route 101 |
 | Audino | Route 101 |
@@ -36,6 +37,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Chatot | Route 106 |
 | Helioptile | Route 110 |
 | Doduo | Route 110 |
@@ -44,6 +46,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Meowth | Route 117 |
 | Farfetch'd | Route 117 |
 | Minccino | Route 117 |
@@ -58,6 +61,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Rufflet | Route 112 |
 | Spinda | Route 113 |
 | Bouffalant | Route 113 |
@@ -67,11 +71,13 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Kangaskhan | Norman Reward |
 | Girafarig | Sandstrewn Ruins (Exterior) |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Jigglypuff | Route 115 |
 | Munchlax | Route 115 |
 | Lickitung | Route 118 |
@@ -84,6 +90,7 @@
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Furfrou | Route 121 |
 | Komala | Route 121 |
 | Chansey | Safari Zone North-West |
@@ -94,14 +101,17 @@
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Regigigas | Sealed Chamber (with all regis) (Legendary) |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Drampa | Meteor Falls (B1F Room 1) |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Arceus | Route 119 (DexNav) |
 | Type: Null | Victory Road B1F (DexNav) |
 # Fire
@@ -109,6 +119,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Torchic (#) | Starter |
 | Chimchar (#) | Starter |
 | Tepig (#) | Starter |
@@ -130,6 +141,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Crabrawler | Route 106 |
 | Bounsweet (#) | Petalburg Woods Area 2 |
 | Poliwag (%) | Petalburg Woods Area 3 |
@@ -138,6 +150,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Hitmonchan | Brawly Reward |
 | Stufful | Verdant Glade |
 | Torchic (#) | Game Corner |
@@ -148,6 +161,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Machoke | Route 112 |
 | Tyrogue | Route 112 |
 | Sawk | Route 112 |
@@ -159,27 +173,33 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Hawlucha | Sandstrewn Ruins (Exterior) |
 | Meditite | Sandstrewn Ruins (Exterior) |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Elekid (#) | New Mauville |
 | Passimian | Route 119 |
 | Meloetta (%) | Mystery Gift |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Pangoro | Route 121 |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Mewtwo (#) | Altering Cave (Legendary) |
 | Arceus (%) | Route 119 (DexNav) |
 | Cobalion | Route 121 (DexNav) |
@@ -196,6 +216,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Rowlet (*) | Starter |
 | Wurmple (%) | Route 101 |
 | Wingull | Route 103 |
@@ -219,6 +240,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Chatot | Route 106 |
 | Drifloon | Route 106 |
 | Doduo | Route 110 |
@@ -232,6 +254,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Farfetch'd | Route 117 |
 | Delibird | Seaspray Cave B1F |
 | Togepi (#) | Daycare (Daily Egg) |
@@ -241,6 +264,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Vullaby | Route 112 |
 | Rufflet | Route 112 |
 | Skarmory | Route 113 |
@@ -254,6 +278,7 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Sigilyph | Mirage Tower |
 | Xatu | Sandstrewn Ruins (Exterior) |
 | Hawlucha | Sandstrewn Ruins (Exterior) |
@@ -264,25 +289,30 @@
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Mantyke | Route 107 (Surf) |
 | Rotom (%) | New Mauville (complete) |
 | Zapdos | New Mauville (Legendary) |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Articuno | Shoal Cave (Legendary) |
 | Drifblim | Mt Pyre (Exterior) |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Rayquaza | Sky Pillar (Legendary) |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Bagon (#) | Meteor Falls (B1F Room 2) |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Shaymin (%) | Route 119 (DexNav) |
 | Arceus (%) | Route 119 (DexNav) |
 | Tornadus | Route 120 (DexNav) |
@@ -299,6 +329,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Bulbasaur | Starter |
 | Wurmple (%) | Route 101 |
 | Tentacool | Route 103 |
@@ -313,6 +344,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Grimer | Route 106 |
 | Grimer (Alolan) | Route 106 |
 | Mareanie | Route 109 |
@@ -331,10 +363,12 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Toxel | Route 110 Reward |
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Seviper | Route 114 |
 | Skorupi | Route 114 |
 | Qwilfish | Route 115 (Good Rod) |
@@ -342,24 +376,30 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Amoonguss | Route 119 |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Amoongus | Route 118 |
 | Venomoth | Route 120 |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Arceus (%) | Route 119 (DexNav) |
 | Type: Null (#) (%) | Victory Road B1F (DexNav) |
 | Nihilego | Route 133 (DexNav) |
@@ -369,6 +409,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Cyndaquil (#) | Starter |
 | Mudkip (#) | Starter |
 | Turtwig (#) | Starter |
@@ -391,6 +432,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Sandygast | Route 109 (Sand Mounds) |
 | Remoraid (#) | Route 107 |
 | Geodude | Granite Cave 1F |
@@ -401,6 +443,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Barboach | Route 111 |
 | Cyndaquil (#) | Game Corner |
 | Mudkip (#) | Game Corner |
@@ -408,6 +451,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Numel | Route 112 |
 | Phanpy | Route 114 |
 | Skorupi (&) (*) | Route 114 |
@@ -417,6 +461,7 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Sandshrew | Route 111 |
 | Trapinch | Route 111 |
 | Gible | Route 111 |
@@ -427,19 +472,24 @@
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Groudon | Same as Vanilla Emerald |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Arceus (%) | Route 119 (DexNav) |
 | Landorus | Route 120 (DexNav) |
 | Zygarde | Route 111 (DexNav) |
@@ -449,6 +499,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Bonsly | Route 101 |
 | Aron | Petalburg City |
 | Larvitar | Rusturf Tunnel |
@@ -459,6 +510,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Amaura | Roxanne Reward |
 | Corsola | Route 109 |
 | Geodude | Granite Cave 1F |
@@ -467,6 +519,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Snorunt | Seaspray Cave B1F |
 | Rhyhorn | Daycare (Daily Egg) |
 | Geodude (Alolan) | Game Corner |
@@ -474,6 +527,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Shuckle | Route 111 (Rock Smash) |
 | Slugma (#) | Fiery Path |
 | Lunatone | Meteor Falls 1F (Room 1) |
@@ -485,6 +539,7 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Relicanth | Sandstrewn Ruins (Interior) |
 | Omanyte | Helix Fossil (Sandstrewn Ruins) |
 | Kabuto | Dome Fossil (Sandstrewn Ruins) |
@@ -499,20 +554,25 @@
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Regirock | Route 111 (Legendary) |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Diancie | Cave of Origin (Legendary) |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Arceus (%) | Route 119 (DexNav) |
 | Terrakion | Route 121 (DexNav) |
 | Type: Null (#) (%) | Victory Road B1F (DexNav) |
@@ -523,6 +583,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Wurmple | Route 101 |
 | Swadloon | Route 101 |
 | Surskit | Route 102 |
@@ -543,6 +604,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Venipede | Petalburg Woods Area 2 |
 | Venonat | Petalburg Woods Area 2 (Cut) |
 | Yanma | Petalburg Woods Area 3 |
@@ -552,6 +614,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Volbeat | Route 117 |
 | Illumise | Route 117 |
 | Karrablast | Route 117 |
@@ -561,6 +624,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Shuckle | Route 111 (Rock Smash) |
 | Skorupi (*) | Route 114 |
 | Durant | Fiery Path |
@@ -573,24 +637,30 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Trapinch (#) | Route 111 |
 | Anorith | Claw Fossil (Mirage Tower) |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Venomoth | Route 120 |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Arceus (%) | Route 119 (DexNav) |
 | Genesect | Route 127 (DexNav) |
 | Type: Null (#) (%) | Victory Road B1F (DexNav) |
@@ -601,6 +671,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Rowlet (#) | Starter |
 | Shuppet | Oldale Town |
 | Sandygast | Oldale Town |
@@ -611,6 +682,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Frillish | Slateport City |
 | Sandygast | Route 109 (Sand Mounds) |
 | Misdreavus | Petalburg Woods Area 3 |
@@ -625,22 +697,26 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Snorunt (%) | Seaspray Cave B1F |
 | Shuppet | Daycare (Daily Egg) |
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Sinistea | Route 111 South Reward |
 | Dreepy | Route 113 Reward |
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Golett | Mirage Tower |
 | Yamask | Mirage Tower |
 | Sigilyph (&) | Mirage Tower |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Pumpkaboo | Route 120 |
 | Rotom | New Mauville (complete) |
 | Spiritomb | Abandoned Ship (with Lickitung or Slugma) |
@@ -648,18 +724,22 @@
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Duskull | Route 121 |
 | Mimikyu | Mt Pyre (4F - 6F) |
 | Drifblim | Mt Pyre (Exterior) |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Cosmog (%) | Littleroot Town (Gift from Birch) |
 | Giratina | Route 116 (DexNav) |
 | Darkrai | Route 117 (DexNav) |
@@ -674,6 +754,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Squirtle (#) | Starter |
 | Piplup (#) | Starter |
 | Diglett-Alola | Oldale Town |
@@ -691,6 +772,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Magnemite | Route 110 |
 | Mawile | Granite Cave B1F/B2F |
 | Onix (#) | Granite Cave B1F/B2F |
@@ -701,6 +783,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Karrablast (#) | Route 117 |
 | Sandshrew (Alolan) | Game Corner |
 | Squirtle (#) | Game Corner |
@@ -709,6 +792,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Klefki | Route 113 |
 | Skarmory | Route 113 |
 | Heatmor | Fiery Path |
@@ -717,28 +801,34 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Yamask (#) | Mirage Tower |
 | Shieldon | Armor Fossil (Sandstrewn Ruins) |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Togedemaru | New Mauville |
 | Dhelmise (&) | Abandoned Ship (Good Rod) |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Heatran | Scorched Slab (Legendary) |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Registeel | Route 120 (Legendary) |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Jirachi | Meteor Falls (Legendary) |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Cosmog (%) | Littleroot Town (Gift from Birch) |
 | Meltan | Mossdeep City (Steven's House) |
 | Magearna | Mystery Gift |
@@ -757,6 +847,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Charmander | Starter |
 | Cyndaquil | Starter |
 | Torchic | Starter |
@@ -777,6 +868,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Pansear | Petalburg Woods Area 2 |
 | Cubone (%) | Granite Cave B1F/B2F |
 | Oricorio (%) | Dewford Meadow |
@@ -786,6 +878,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Sunkern (#) | Route 117 (Cut) |
 | Charmander | Game Corner |
 | Cyndaquil | Game Corner |
@@ -799,6 +892,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Numel | Route 112 |
 | Ponyta | Route 112 |
 | Slugma | Fiery Path |
@@ -812,25 +906,31 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Darumaka | Mirage Tower |
 | Moltres | Ember Path (Legendary) |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Rotom (%) | New Mauville (complete) |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Heatran | Scorched Slab (Legendary) |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Ho-oh | Navel Rock (Legendary) |
 | Entei | Route 114 (DexNav) |
 | Groudon | Terra Cave (Legendary) |
@@ -845,6 +945,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Squirtle | Starter |
 | Totodile | Starter |
 | Mudkip | Starter |
@@ -878,6 +979,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Staryu | Dewford Town |
 | Shellder | Dewford Town |
 | Horsea | Slateport City |
@@ -897,6 +999,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Wailmer | Route 110 |
 | Chinchou | Route 110 |
 | Barboach | Route 111 |
@@ -915,6 +1018,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Ducklett | Route 114 |
 | Binacle | Route 106 (Rock Smash) |
 | Wimpod | Route 106 (Rock Smash) |
@@ -927,6 +1031,7 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Relicanth | Sandstrewn Ruins (Interior) |
 | Ash Greninja | Mystery Gift |
 | Omanyte | Helix Fossil (Sandstrewn Ruins) |
@@ -935,6 +1040,7 @@
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Mantyke | Route 107 (Surf) |
 | Rotom (%) | New Mauville (complete) |
 | Dracovish | Route 115 Reward |
@@ -943,18 +1049,22 @@
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Clamperl | Underwater Grass (Route 124/5/6/7) |
 | Kyogre | Same as Vanilla Emerald |
 | Regice | Route 105 (Legendary) |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Suicune | Route 114 (DexNav) |
 | Lugia | Navel Rock (Legendary) |
 | Kyogre | Marine Cave (Legendary) |
@@ -971,6 +1081,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Bulbasaur | Starter |
 | Chikorita | Starter |
 | Treecko | Starter |
@@ -999,6 +1110,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Exeggcute | Route 106 |
 | Pansage | Petalburg Woods Area 2 |
 | Morelull | Petalburg Woods Area 2 |
@@ -1010,6 +1122,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Deerling | Route 117 |
 | Sunkern | Route 117 (Cut) |
 | Snover | Seaspray Cave B1F |
@@ -1025,9 +1138,11 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Cacnea | Route 111 |
 | Maractus | Route 111 |
 | Skiploom | Sandstrewn Ruins (Exterior) |
@@ -1036,6 +1151,7 @@
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Tangela | Route 115 |
 | Carnivine | Route 118 |
 | Amoongus | Route 119 |
@@ -1045,15 +1161,19 @@
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Celebi | Route 118 (DexNav) |
 | Shaymin | Route 119 (DexNav) |
 | Arceus (%) | Route 119 (DexNav) |
@@ -1066,6 +1186,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Shinx | Route 103 |
 | Blitzle | Route 103 |
 | Charjabug | Route 103 |
@@ -1078,6 +1199,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Electrike | Route 110 |
 | Plusle | Route 110 |
 | Minun | Route 110 |
@@ -1090,6 +1212,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Chinchou | Route 110 |
 | Volbeat | Route 117 |
 | Porygon (#) | Game Corner |
@@ -1099,12 +1222,15 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Dedenne | Route 118 |
 | Rotom | New Mauville (complete) |
 | Elekid | New Mauville |
@@ -1116,15 +1242,19 @@
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Raikou | Route 114 (DexNav) |
 | Arceus (%) | Route 119 (DexNav) |
 | Thundurus | Route 120 (DexNav) |
@@ -1138,6 +1268,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Fennekin (#) | Starter |
 | Kirlia | Route 102 |
 | Gothorita | Route 102 |
@@ -1152,6 +1283,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Staryu (#) | Dewford Town |
 | Inkay | Route 106 |
 | Exeggcute | Route 106 |
@@ -1166,6 +1298,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Munna | Verdant Glade |
 | Espurr | Verdant Glade |
 | Smoochum | Seaspray Cave B1F |
@@ -1174,6 +1307,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Bruxish | Route 109 (Good Rod) |
 | Lunatone | Meteor Falls 1F (Room 1) |
 | Solrock | Meteor Falls 1F (Room 1) |
@@ -1183,6 +1317,7 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Baltoy | Route 111 |
 | Sigilyph | Mirage Tower |
 | Girafarig | Sandstrewn Ruins (Exterior) |
@@ -1191,11 +1326,13 @@
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Oranguru | Route 118 |
 | Meloetta | Mystery Gift |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Hypno | Route 121 |
 | Elgyem | Route 121 |
 | Wobbuffet | Safari Zone South |
@@ -1203,13 +1340,16 @@
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Jirachi | Meteor Falls (Legendary) |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Cosmog | Littleroot Town (Gift from Birch) |
 | Mewtwo | Altering Cave (Legendary) |
 | Latios | Roaming/Southern Island (Legendary) |
@@ -1235,6 +1375,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Smoochum | Oldale Town |
 | Swinub | Oldale Town |
 | Eevee (%) | Rustboro City |
@@ -1252,6 +1393,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Amaura | Roxanne Reward |
 | Shellder (#) | Dewford Town |
 | Crabrawler | Route 106 |
@@ -1259,18 +1401,22 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Vulpix (Alolan) | Game Corner |
 | Sandshrew (Alolan) | Game Corner |
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Darumaka (Galarian) | Route 111 North Reward |
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Rotom (%) | New Mauville (complete) |
 | Arctozolt | Route 111 Desert Reward |
 | Arctovish | Route 119 Reward |
@@ -1278,16 +1424,20 @@
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Articuno | Shoal Cave (Legendary) |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Arceus (%) | Route 119 (DexNav) |
 | Kyurem | Route 123 (DexNav) |
 | Type: Null (#) (%) | Victory Road B1F (DexNav) |
@@ -1297,6 +1447,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Charmander (#) | Starter |
 | Treecko (#) | Starter |
 | Snivy (#) | Starter |
@@ -1311,6 +1462,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Horsea (#) | Slateport City |
 | Exeggcute (%) | Route 106 |
 | Goomy | Petalburg Woods Area 3 |
@@ -1320,6 +1472,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Bagon | Daycare (Daily Egg) |
 | Dratini | Daycare (Daily Egg) |
 | Charmander (#) | Game Corner |
@@ -1328,6 +1481,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Swablu (#) | Route 114 |
 | Druddigon | Meteor Falls 1F (Room 1) |
 | Jangmo-o | Jagged Pass |
@@ -1336,30 +1490,36 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Trapinch (#) (&) | Route 111 |
 | Gible | Route 111 |
 | Tyrunt | Jaw Fossil (Sandstrewn Ruins) |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Dracozolt | Route 118 East Reward |
 | Dracovish | Route 115 Reward |
 | Lapras (&) | Spenser Reward |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Rayquaza | Sky Pillar (Legendary) |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Drampa | Meteor Falls (B1F Room 1) |
 | Bagon | Meteor Falls (B1F Room 2) |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Latios | Roaming/Southern Island (Legendary) |
 | Latias | Roaming/Southern Island (Legendary) |
 | Dialga | Route 116 (DexNav) |
@@ -1378,6 +1538,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Totodile (#) | Starter |
 | Froakie (#) | Starter |
 | Litten (#) | Starter |
@@ -1403,6 +1564,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Inkay | Route 106 |
 | Grimer (Alolan) | Route 106 |
 | Stunky | Route 110 |
@@ -1412,6 +1574,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Carvanha | Route 118 |
 | Rattata (Alolan) | Game Corner |
 | Meowth (Alolan) | Game Corner |
@@ -1422,33 +1585,40 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Vullaby | Route 112 |
 | Skorupi (#) | Route 114 |
 | Seviper | Route 114 |
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Cacnea (#) | Route 111 |
 | Sandile | Route 111 |
 | Ash Greninja | Mystery Gift |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Absol | Route 120 |
 | Spiritomb | Abandoned Ship (with Lickitung or Slugma) |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Pangoro | Route 121 |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Darkrai | Route 117 (DexNav) |
 | Arceus (%) | Route 119 (DexNav) |
 | Yveltal | Route 111 (DexNav) |
@@ -1460,6 +1630,7 @@
 ## Gym 1
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Chikorita (#) | Starter |
 | Popplio (#) | Starter |
 | Audino (#) | Route 101 |
@@ -1480,6 +1651,7 @@
 ## Gym 2
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Morelull | Petalburg Woods Area 2 |
 | Misdreavus | Petalburg Woods Area 3 |
 | Mawile | Granite Cave B1F/B2F |
@@ -1493,6 +1665,7 @@
 ## Gym 3
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Illumise | Route 117 |
 | Togepi | Daycare (Daily Egg) |
 | Feebas (#) | Daycare (Daily Egg) |
@@ -1504,6 +1677,7 @@
 ## Gym 4
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Klefki | Route 113 |
 | Swablu (#) | Route 114 |
 | Clefairy | Meteor Falls 1F (Room 1) |
@@ -1511,27 +1685,33 @@
 ## Gym 5
 
 | Pokemon | Location |
+| ------------ | ------------ |
 ## Gym 6
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Jigglypuff | Route 115 |
 | Dedenne | Route 118 |
 | Absol (#) | Route 120 |
 ## Gym 7
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Mimikyu | Mt Pyre (4F - 6F) |
 ## Gym 8
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Clamperl (%) | Underwater Grass (Route 124/5/6/7) |
 ## Elite Four
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Diancie | Cave of Origin (Legendary) |
 ## Postgame
 
 | Pokemon | Location |
+| ------------ | ------------ |
 | Magearna | Mystery Gift |
 | Ho-oh | Navel Rock (Legendary) |
 | Arceus (%) | Route 119 (DexNav) |
