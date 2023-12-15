@@ -1,5 +1,3 @@
-# Welcome to the Elite Redux wiki!
-
 ## Introduction
 TL;DR: If you like challenges, love battling & teambuilding with zero grinding, all within a fresh & unique package with tons of Quality of Life changes, this hack is for you. Pokémon Elite Redux is not just another difficulty hack. Its features combined are probably nothing you’ve seen before.
 Hi, my name is Darky. I loved Pokémon games since I was 6 years old. I’ve been playing ROM hacks for many years now, and started making custom patches for myself to ROM hacks I loved many years ago.
