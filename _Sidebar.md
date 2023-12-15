@@ -1,6 +1,6 @@
 # Main Pages
-[Home](home)
-[Items](items)
++ [Home](home)
++ [Items](items)
 
 # Monotype Guides
 + [Normal](normal)
