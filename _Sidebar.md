@@ -1,6 +1,6 @@
 # Main Pages
 [Home](home)
-
+[Items](items)
 
 # Monotype Guides
 + [Normal](normal)
@@ -22,6 +22,7 @@
 + [Dark](dark)
 + [Fairy](fairy)
 ***
+[items]: https://github.com/Elite-Redux/eliteredux/wiki/Items
 [home]: https://github.com/Elite-Redux/eliteredux/wiki/Home
 [normal]: https://github.com/Elite-Redux/eliteredux/wiki/Normal
 [fighting]: https://github.com/Elite-Redux/eliteredux/wiki/Fighting
