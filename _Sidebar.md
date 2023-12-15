@@ -18,6 +18,8 @@
 + [Dark](dark)
 + [Fairy](fairy)
 
+***
+
 [normal]: https://github.com/Elite-Redux/eliteredux/wiki/Normal
 [fighting]: https://github.com/Elite-Redux/eliteredux/wiki/Fighting
 [flying]: https://github.com/Elite-Redux/eliteredux/wiki/Flying
