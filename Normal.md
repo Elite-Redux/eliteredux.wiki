@@ -1,5 +1,18 @@
-# Normal
-
+# Legend
+## Encounter Types Index (by color)
++ ${\color{YellowGreen}Grass/Cave}$
++ ${\color{Salmon}Starter}$
++ ${\color{NavyBlue}Fishing}$
++ ${\color{Orange}Berry/Cut/Rock \ Smash}$
++ ${\color{Orchid}Trade/Special}$
++ ${\color{Goldenrod}Honey}$
+## Pokemon Notes
+* A # symbol indicates Pokemon who's (Mega) Evolutions gain this typing.
+* A * symbol indicate Pokemon who will evolve out of this typing.
+* A % symbol indicates Pokemon who require a special evolution or form to get this typing
+* A & symbol indicates Pokemon who require a specific ability to get this typing
+## Credits
+The actual data was gathered by Xayah on version of 1.5.2 of Elite Redux using the dex by Ydarissep. Translated from Excel to Markdown by Nyaaaa.
 ## Gym 1
 
 | Pokemon | Location |
