@@ -1,3 +1,7 @@
+# Main Pages
+[Home](home)
+
+
 # Monotype Guides
 + [Normal](normal)
 + [Fighting](fighting)
@@ -18,7 +22,7 @@
 + [Dark](dark)
 + [Fairy](fairy)
 ***
-
+[home]: https://github.com/Elite-Redux/eliteredux/wiki/Home
 [normal]: https://github.com/Elite-Redux/eliteredux/wiki/Normal
 [fighting]: https://github.com/Elite-Redux/eliteredux/wiki/Fighting
 [flying]: https://github.com/Elite-Redux/eliteredux/wiki/Flying
