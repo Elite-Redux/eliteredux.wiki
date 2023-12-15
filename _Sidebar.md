@@ -1,6 +1,5 @@
-.Main 2
+.Monotype Guides
 [%collapsible]
 ====
-. link:./subitem3[Subitem 3]
-. link:./subitem4[Subitem 4]
+
 ====
