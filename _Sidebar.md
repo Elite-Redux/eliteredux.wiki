@@ -23,6 +23,14 @@
 + [Fairy](fairy)
 
 # Monoregion guides
++ [Kanto](kanto)
++ [Johto](johto)
++ [Hoenn](hoenn)
++ [Sinnoh](sinnoh)
++ [Unova](unova)
++ [Kalos](kalos)
++ [Alola](alola)
++ [Galar](galar)
 
 ***
 [items]: https://github.com/Elite-Redux/eliteredux/wiki/Items
@@ -45,7 +53,12 @@
 [dragon]: https://github.com/Elite-Redux/eliteredux/wiki/Dragon
 [dark]: https://github.com/Elite-Redux/eliteredux/wiki/Dark
 [fairy]: https://github.com/Elite-Redux/eliteredux/wiki/Fairy
-
-
-
+[kanto]: https://github.com/Elite-Redux/eliteredux/wiki/Kanto
+[johto]: https://github.com/Elite-Redux/eliteredux/wiki/Johto
+[hoenn]: https://github.com/Elite-Redux/eliteredux/wiki/Hoenn
+[sinnoh]: https://github.com/Elite-Redux/eliteredux/wiki/Sinnoh
+[unova]: https://github.com/Elite-Redux/eliteredux/wiki/Unova
+[kalos]: https://github.com/Elite-Redux/eliteredux/wiki/Kalos
+[alola]: https://github.com/Elite-Redux/eliteredux/wiki/Alola
+[galar]: https://github.com/Elite-Redux/eliteredux/wiki/Galar
 
