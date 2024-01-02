@@ -43,6 +43,6 @@
 [dark]: https://github.com/Elite-Redux/eliteredux/wiki/Dark
 [fairy]: https://github.com/Elite-Redux/eliteredux/wiki/Fairy
 
-#Monoregion guides
+# Monoregion guides
 
 
