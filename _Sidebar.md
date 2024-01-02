@@ -21,6 +21,9 @@
 + [Dragon](dragon)
 + [Dark](dark)
 + [Fairy](fairy)
+
+# Monoregion guides
+
 ***
 [items]: https://github.com/Elite-Redux/eliteredux/wiki/Items
 [home]: https://github.com/Elite-Redux/eliteredux/wiki/Home
@@ -43,6 +46,6 @@
 [dark]: https://github.com/Elite-Redux/eliteredux/wiki/Dark
 [fairy]: https://github.com/Elite-Redux/eliteredux/wiki/Fairy
 
-# Monoregion guides
+
 
 
